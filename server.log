@@ -1,0 +1,73 @@
+
+> buffet@0.1.0 dev
+> next dev
+
+   ▲ Next.js 16.0.8 (Turbopack)
+   - Local:         http://localhost:3000
+   - Network:       http://192.168.88.8:3000
+
+ ✓ Starting...
+ ✓ Ready in 1034ms
+ GET / 200 in 2.8s (compile: 2.7s, render: 101ms)
+Attempting analysis with gemini-2.5-flash...
+ POST /api/analyze 200 in 21.5s
+Attempting analysis with gemini-2.5-flash...
+ POST /api/analyze 200 in 18.0s
+Error: Cannot find module 'next/dist/compiled/cookie'
+Require stack:
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/server/api-utils/get-cookie-parser.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/shared/lib/router/utils/prepare-destination.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/shared/lib/router/utils/middleware-route-matcher.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/server/lib/router-utils/filesystem.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/server/lib/router-server.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/server/lib/start-server.js
+    at ignore-listed frames {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+Error: Cannot find module 'next/dist/compiled/cookie'
+Require stack:
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/server/api-utils/get-cookie-parser.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/shared/lib/router/utils/prepare-destination.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/shared/lib/router/utils/middleware-route-matcher.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/server/lib/router-utils/filesystem.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/server/lib/router-server.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/server/lib/start-server.js
+    at ignore-listed frames {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+Error: Cannot find module 'next/dist/compiled/cookie'
+Require stack:
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/server/api-utils/get-cookie-parser.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/shared/lib/router/utils/prepare-destination.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/shared/lib/router/utils/middleware-route-matcher.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/server/lib/router-utils/filesystem.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/server/lib/router-server.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/server/lib/start-server.js
+    at ignore-listed frames {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+Error: Cannot find module 'next/dist/compiled/cookie'
+Require stack:
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/server/api-utils/get-cookie-parser.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/shared/lib/router/utils/prepare-destination.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/shared/lib/router/utils/middleware-route-matcher.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/server/lib/router-utils/filesystem.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/server/lib/router-server.js
+- /Users/eric/PG/anti_gravity/buffet/node_modules/next/dist/server/lib/start-server.js
+    at ignore-listed frames {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+Error: Turbopack build failed with 1 errors:
+./
+Error: Next.js inferred your workspace root, but it may not be correct.
+    We couldn't find the Next.js package (next/package.json) from the project directory: /Users/eric/PG/anti_gravity/buffet
+     To fix this, set turbopack.root in your Next.js config, or ensure the Next.js package is resolvable from this directory.
+    Note: For security and performance reasons, files outside of the project directory will not be compiled.
+    See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+
+    at ignore-listed frames
+[?25h
